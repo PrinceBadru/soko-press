@@ -1,0 +1,55 @@
+SOKO PRESS — EDITION SP-02
+WHATSAPP CATALOG & CLOSING MANUAL (UGANDA EDITION)
+================================================================================
+
+Most Ugandan sellers lose half their sales in the DM—not because the product
+is weak, but because replies are too slow, prices are buried, or buyers do not
+trust sending money without clear confirmation steps.
+
+PART 1: SETTING UP A SHOP-READY WHATSAPP BUSINESS PROFILE
+--------------------------------------------------------------------------------
+1. Display Name: Match your TikTok / Instagram handle word for word.
+2. Profile Photo: High-contrast product shot or clean wordmark—never a blurry
+   selfie or stock graphic.
+3. About Line: "[What you sell] · Kampala & Upcountry · Airtel Money Accepted"
+4. Catalog Items: Always list price in UGX upfront (e.g., "UGX 35,000"). Hiding
+   prices triggers tire-kickers and burns time.
+5. Labels to Create:
+   - [NEW LEAD]       Asked for details
+   - [SENT NUMBER]    Given Airtel Money payment step
+   - [PAID]           Transaction ID verified
+   - [DISPATCHED]     Sent via boda / bus / digital download link
+
+PART 2: THE 3-MINUTE CLOSING SEQUENCE (COPY & PASTE)
+--------------------------------------------------------------------------------
+Reply #1 — Immediate Greeting (send within 2 minutes):
+"Thanks for messaging! Yes, [Item Name] is available at UGX [Price].
+Reply with 'YES' and I'll send the direct Airtel Money step + delivery time."
+
+Reply #2 — Frictionless Airtel Money Payment Step:
+"Great! To confirm your order #[Ref]:
+1. Dial *185*1*1*0755481373*[Amount]# on your Airtel line
+2. Enter your PIN to confirm UGX [Amount]
+3. Forward the SMS Transaction ID here and I release your order immediately."
+
+Reply #3 — Gentle 45-Minute Follow-Up (No Pressure):
+"Quick check—did you get a chance to complete the Airtel Money step for
+[Item Name]? I've held your slot/stock for today. Let me know if you have any
+question before paying!"
+
+PART 3: HANDLING COMMON OBJECTIONS
+--------------------------------------------------------------------------------
+"Why should I pay before receiving?"
+-> "Totally fair question. Every payment generates an official Airtel Money
+   Transaction ID tied to our registered business line, and we send your receipt
+   and tracking/download immediately. Here's yesterday's verified dispatch proof."
+
+"Give me last price."
+-> Never discount a single unit blindly. Offer a bundle instead:
+   "Our single price is fixed at UGX [X] so quality stays high. If you pick
+   [Item 2] together today, I knock 15% off the combined total."
+
+"I'll buy end month."
+-> Tag the chat [PAYDAY], and send a single WhatsApp broadcast on the 27th at
+   4:00 PM EAT—no spam, just a friendly stock/edition reminder.
+================================================================================

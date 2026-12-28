@@ -1,0 +1,7 @@
+Item Description,Qty,Supplier Price (USD),FX Rate (UGX per USD),Base Goods (UGX),Shipping / Cargo (UGX),Clearing & Taxes (UGX),Local Boda / Transport (UGX),Total Landed Cost (UGX),Unit Landed Cost (UGX),Target Retail Price (UGX),Unit Gross Profit (UGX),Gross Margin %,Batch Revenue (UGX),Batch Net Profit (UGX)
+LED Ring Light 12-inch,10,4.50,3750,=B2*C2*D2,95000,45000,15000,=E2+F2+G2+H2,=ROUND(I2/B2,0),65000,=K2-J2,=ROUND((L2/K2)*100,1),=B2*K2,=B2*L2
+Mini Wireless Mic (Dual),15,6.20,3750,=B3*C3*D3,110000,55000,15000,=E3+F3+G3+H3,=ROUND(I3/B3,0),85000,=K3-J3,=ROUND((L3/K3)*100,1),=B3*K3,=B3*L3
+Silicone Phone Case Pack,30,1.10,3750,=B4*C4*D4,60000,25000,10000,=E4+F4+G4+H4,=ROUND(I4/B4,0),22000,=K4-J4,=ROUND((L4/K4)*100,1),=B4*K4,=B4*L4
+,TOTAL BATCH,,,=SUM(E2:E4),=SUM(F2:F4),=SUM(G2:G4),=SUM(H2:H4),=SUM(I2:I4),,,,,=SUM(N2:N4),=SUM(O2:O4)
+,MARKUP SAFETY CHECK: Aim for Retail >= 2.0x Unit Landed Cost (50%+ gross margin) so you still profit after ads, delivery & Airtel Money fees.,,,,,,,,,,,,,
+,FX BUFFER TIP: Always add +50 to +100 UGX above today's USD rate to protect against exchange swings while cargo is in transit.,,,,,,,,,,,,,

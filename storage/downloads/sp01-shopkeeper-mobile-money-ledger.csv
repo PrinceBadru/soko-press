@@ -1,0 +1,11 @@
+Date,Channel,Order Ref,Item / Product,Qty,Unit Price (UGX),Gross Sale (UGX),Product Cost / Stock (UGX),Delivery / Boda Cost (UGX),Ad Spend (UGX),Airtel / Gateway Fee (UGX),Excise Duty 0.5% (UGX),Net Profit (UGX),Payment Status,Customer Phone
+2026-12-01,Airtel Direct,SP-1001,Skin Care Gift Set,1,85000,85000,42000,7000,4000,0,425,=G2-H2-I2-J2-K2-L2,PAID,0755000111
+2026-12-01,WhatsApp + Airtel,SP-1002,Wireless Earbuds Pro,2,65000,130000,70000,8000,6000,0,650,=G3-H3-I3-J3-K3-L3,PAID,0702000222
+2026-12-02,Walk-In + Airtel,SP-1003,Phone Tripod Stand,1,45000,45000,20000,0,2500,0,225,=G4-H4-I4-J4-K4-L4,PAID,0741000333
+2026-12-03,TikTok Live,SP-1004,Digital Ledger Pack,1,25000,25000,0,0,3000,0,125,=G5-H5-I5-J5-K5-L5,PAID,0758000444
+,TOTALS,,,,,=SUM(G2:G5),=SUM(H2:H5),=SUM(I2:I5),=SUM(J2:J5),=SUM(K2:K5),=SUM(L2:L5),=SUM(M2:M5),,
+,RULES TO TRACK WEEKLY,,,,,,,,,,,,,,
+,1. Separate shop cash from personal Airtel balance every Sunday evening.,,,,,,,,,,,,,,
+,2. Reserve 0.5% of Mobile Money withdrawals for Uganda excise duty before spending profit.,,,,,,,,,,,,,,
+,3. Any product with Net Profit below 25% of Gross Sale needs either a price increase or cheaper wholesale supplier.,,,,,,,,,,,,,,
+,4. Replace sample rows 2-5 with your real daily orders. Open directly in Google Sheets or Excel on your phone.,,,,,,,,,,,,,,

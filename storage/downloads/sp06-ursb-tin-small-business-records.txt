@@ -1,0 +1,40 @@
+SOKO PRESS — EDITION SP-06
+URSB, TIN & SMALL BUSINESS RECORDS KIT (UGANDA)
+================================================================================
+Note: Practical operational records guide—not formal legal or tax advice.
+Verify current filing thresholds with URA or a certified accountant.
+
+1. CLEAN BUSINESS FOUNDATION CHECKLIST
+--------------------------------------------------------------------------------
+[ ] Reserve and register Business Name or SMC Ltd on URSB (ursb.go.ug).
+[ ] Apply for Individual / Non-Individual TIN via URA portal (ura.go.ug).
+[ ] Dedicate one Airtel Money line strictly to business sales so personal
+    spending never mixes with revenue.
+[ ] Save a simple monthly folder structure on Google Drive:
+      /2026/01-Jan/Receipts
+      /2026/01-Jan/Orders-CSV
+      /2026/01-Jan/Bank-Airtel-Statements
+
+2. MONTHLY RECORD-KEEPING ROUTINE (15 MINUTES)
+--------------------------------------------------------------------------------
+[ ] Export your Orders Ledger CSV from Soko Press Admin (/admin).
+[ ] Save PDF receipts for internet data, hosting/domain, Meta/TikTok ads,
+    boda courier fees, and packaging supplies.
+[ ] Reconcile Airtel Money SMS/statement totals against your Paid Orders total.
+[ ] Set aside 0.5% withdrawal excise duty reserve before paying yourself.
+
+3. SIMPLE CUSTOMER POLICY BLOCK (PASTE ON YOUR PAGE)
+--------------------------------------------------------------------------------
+"Orders are confirmed upon verified Airtel Money payment. Digital editions
+unlock immediately with up to 5 re-downloads via your Order Reference code.
+Need help locating a file? Message our support desk on WhatsApp (0755 481 373)
+with your Order Reference (e.g. SP-XXXX) Mon-Sat, 9 AM - 6 PM EAT."
+
+4. BASIC CREATOR / CONTRACTOR AGREEMENT SUMMARY
+--------------------------------------------------------------------------------
+Before paying any influencer or freelancer:
+- Deliverable count & exact format (e.g., 2 vertical videos, 30-45s each)
+- Flat UGX fee + payment split (50% start / 50% delivery) OR affiliate %
+- Posting date window and usage rights (organic vs paid ads)
+- Confirmation of phone number for Airtel Money settlement
+================================================================================
