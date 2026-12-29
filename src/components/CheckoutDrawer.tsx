@@ -438,7 +438,7 @@ export function CheckoutDrawer({
                         </div>
 
                         {formError && (
-                          <div className="flex items-start gap-2 rounded-sm border border-airtel/30 bg-red-50 px-3 py-2.5 text-xs text-airtel">
+                          <div className="flex items-start gap-2 rounded-sm border border-airtel/30 bg-airtel/10 px-3 py-2.5 text-xs text-airtel">
                             <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
                             <span>{formError}</span>
                           </div>
@@ -564,7 +564,7 @@ export function CheckoutDrawer({
 
                       <a
                         href={buildAirtelTelHref(activeOrder.amountUgx)}
-                        className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-sm bg-ink text-xs font-semibold text-surface transition-colors hover:bg-stone"
+                        className="mt-4 flex h-11 w-full items-center justify-center gap-2 rounded-sm bg-ink text-xs font-semibold text-paper transition-opacity hover:opacity-90"
                       >
                         <PhoneCall className="h-3.5 w-3.5" />
                         <span>Dial {activeOrder.ussdCode} on Phone</span>
@@ -729,7 +729,7 @@ export function CheckoutDrawer({
                         <a
                           key={dl.index}
                           href={dl.url}
-                          className="flex items-center justify-between gap-3 rounded-sm border border-ink bg-ink p-4 text-surface transition-colors hover:bg-stone"
+                          className="flex items-center justify-between gap-3 rounded-sm border border-ink bg-ink p-4 text-paper transition-opacity hover:opacity-90"
                         >
                           <div className="min-w-0">
                             <div className="font-mono text-[10px] uppercase tracking-wider opacity-75">
@@ -769,7 +769,7 @@ export function CheckoutDrawer({
 
               {/* STATE 4: FAILED */}
               {activeOrder && currentStatus === "FAILED" && (
-                <div className="space-y-4 rounded-sm border border-airtel/30 bg-red-50 p-6 text-center">
+                <div className="space-y-4 rounded-sm border border-airtel/30 bg-airtel/10 p-6 text-center">
                   <AlertCircle className="mx-auto h-9 w-9 text-airtel" />
                   <h3 className="font-serif text-2xl text-ink">
                     Payment Not Confirmed
@@ -781,7 +781,7 @@ export function CheckoutDrawer({
                   <button
                     type="button"
                     onClick={handleResetToBag}
-                    className="rounded-sm bg-ink px-5 py-2.5 text-xs font-semibold text-surface"
+                    className="rounded-sm bg-ink px-5 py-2.5 text-xs font-semibold text-paper"
                   >
                     Return to Bag
                   </button>

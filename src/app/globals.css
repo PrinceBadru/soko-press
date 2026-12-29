@@ -2,17 +2,49 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --c-paper: 247 245 240;
+  --c-surface: 255 255 255;
+  --c-surface-subtle: 239 236 229;
+  --c-hairline: 228 224 216;
+  --c-hairline-strong: 207 202 192;
+  --c-ink: 20 20 19;
+  --c-stone: 95 92 85;
+  --c-stone-muted: 138 133 123;
+  --c-airtel: 217 32 32;
+  --c-airtel-dark: 183 24 24;
+  --c-verified: 22 101 52;
+  --c-verified-bg: 236 253 243;
+}
+
+html.dark {
+  --c-paper: 16 16 15;
+  --c-surface: 25 25 23;
+  --c-surface-subtle: 34 33 30;
+  --c-hairline: 46 45 41;
+  --c-hairline-strong: 68 66 60;
+  --c-ink: 244 241 234;
+  --c-stone: 168 163 153;
+  --c-stone-muted: 118 114 106;
+  --c-airtel: 235 64 64;
+  --c-airtel-dark: 208 42 42;
+  --c-verified: 74 222 128;
+  --c-verified-bg: 13 42 26;
+}
+
 @layer base {
   html {
-    background-color: #f7f5f0;
-    color: #141413;
+    background-color: rgb(var(--c-paper));
+    color: rgb(var(--c-ink));
     scroll-behavior: smooth;
   }
 
   body {
     overflow-x: hidden;
-    background-color: #f7f5f0;
-    color: #141413;
+    background-color: rgb(var(--c-paper));
+    color: rgb(var(--c-ink));
+    transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 220ms cubic-bezier(0.16, 1, 0.3, 1);
   }
 }
 
@@ -22,7 +54,13 @@
 
 .paper-grid {
   background-image:
-    linear-gradient(to right, rgba(20, 20, 19, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(20, 20, 19, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(20, 20, 19, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 19, 0.045) 1px, transparent 1px);
   background-size: 28px 28px;
+}
+
+html.dark .paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 234, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 234, 0.05) 1px, transparent 1px);
 }

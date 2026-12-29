@@ -78,7 +78,7 @@ export default async function OrderVaultPage({
                   order.status === "PAID"
                     ? "bg-verified-bg text-verified"
                     : order.status === "FAILED"
-                      ? "bg-red-50 text-airtel"
+                      ? "bg-airtel/10 text-airtel"
                       : "bg-paper text-stone border border-hairline"
                 }`}
               >
@@ -132,7 +132,7 @@ export default async function OrderVaultPage({
                   <a
                     key={dl.index}
                     href={dl.url}
-                    className="flex items-center justify-between rounded-sm bg-ink p-4 text-surface transition-colors hover:bg-stone"
+                    className="flex items-center justify-between rounded-sm bg-ink p-4 text-paper transition-opacity hover:opacity-90"
                   >
                     <div>
                       <div className="font-mono text-[10px] uppercase opacity-75">

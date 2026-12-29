@@ -266,7 +266,7 @@ export function AdminDashboard({
           <>
             {/* Prominent Live Verification Queue */}
             {pendingQueue.length > 0 && (
-              <section className="mt-6 rounded-md border border-airtel/40 bg-red-50/70 p-5">
+              <section className="mt-6 rounded-md border border-airtel/40 bg-airtel/10 p-5">
                 <div className="flex items-center justify-between">
                   <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-airtel">
                     Pending Airtel Money Verifications ({pendingQueue.length})
@@ -462,7 +462,7 @@ export function AdminDashboard({
                                 ord.status === "PAID"
                                   ? "bg-verified-bg text-verified"
                                   : ord.status === "FAILED"
-                                    ? "bg-red-50 text-airtel"
+                                    ? "bg-airtel/10 text-airtel"
                                     : "bg-paper text-stone border border-hairline"
                               }`}
                             >

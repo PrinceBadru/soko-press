@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  darkMode: "class",
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -9,18 +10,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        paper: "#F7F5F0",
-        surface: "#FFFFFF",
-        "surface-subtle": "#EFECE5",
-        hairline: "#E4E0D8",
-        "hairline-strong": "#CFCAC0",
-        ink: "#141413",
-        stone: "#5F5C55",
-        "stone-muted": "#8A857B",
-        airtel: "#D92020",
-        "airtel-dark": "#B71818",
-        verified: "#166534",
-        "verified-bg": "#ECFDF3",
+        paper: "rgb(var(--c-paper) / <alpha-value>)",
+        surface: "rgb(var(--c-surface) / <alpha-value>)",
+        "surface-subtle": "rgb(var(--c-surface-subtle) / <alpha-value>)",
+        hairline: "rgb(var(--c-hairline) / <alpha-value>)",
+        "hairline-strong": "rgb(var(--c-hairline-strong) / <alpha-value>)",
+        ink: "rgb(var(--c-ink) / <alpha-value>)",
+        stone: "rgb(var(--c-stone) / <alpha-value>)",
+        "stone-muted": "rgb(var(--c-stone-muted) / <alpha-value>)",
+        airtel: "rgb(var(--c-airtel) / <alpha-value>)",
+        "airtel-dark": "rgb(var(--c-airtel-dark) / <alpha-value>)",
+        verified: "rgb(var(--c-verified) / <alpha-value>)",
+        "verified-bg": "rgb(var(--c-verified-bg) / <alpha-value>)",
       },
       fontFamily: {
         serif: ["var(--font-serif)", "Georgia", "serif"],
